@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { Building2, Ticket, QrCode, TrendingUp } from "lucide-react"
-import { AdminLayout } from "@/components/admin/admin-layout"
+import { AdminLayout } from "@/components/ui/admin/admin-layout"
 import { getEstablishments, getAttractions } from "@/lib/storage"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import Link from "next/link"
