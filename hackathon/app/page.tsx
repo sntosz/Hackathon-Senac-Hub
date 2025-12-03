@@ -96,7 +96,7 @@ export default function HomePage() {
           </Link>
           <button
             onClick={toggleVoice}
-            className="p-4 rounded-2xl bg-secondary hover:bg-secondary/80 transition-colors focus:ring-4 focus:ring-primary"
+            className="p-4 rounded-2xl bg-secondary hover:bg-secondary/80 transition-colors focus:ring-4 focus:ring-primary cursor-pointer"
             aria-label={voiceEnabled ? "Desativar áudio" : "Ativar áudio"}
             aria-pressed={voiceEnabled}
           >

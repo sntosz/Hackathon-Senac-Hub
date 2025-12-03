@@ -24,7 +24,7 @@ export function AccessibleButton({ icon, title, description, onClick, variant = 
       className={cn(
         "flex items-center gap-6 p-6 md:p-8 rounded-2xl transition-all duration-200",
         "focus:ring-4 focus:ring-offset-4 focus:ring-offset-background",
-        "active:scale-[0.98] min-h-[120px]",
+        "active:scale-[0.98] min-h-[120px] cursor-pointer",
         variantStyles[variant],
       )}
       aria-label={`${title}. ${description}`}

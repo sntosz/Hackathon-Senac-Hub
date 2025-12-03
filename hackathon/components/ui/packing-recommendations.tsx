@@ -193,7 +193,6 @@ export function PackingRecommendations({ onBack, speak }: PackingRecommendations
         </button>
         <div>
           <h1 className="text-2xl md:text-3xl font-bold text-foreground">Minha Mala</h1>
-          <p className="text-lg text-primary">Powered by AI</p>
         </div>
       </header>
 
